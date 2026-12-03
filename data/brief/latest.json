@@ -1,7 +1,7 @@
 {
- "run_utc": "2026-12-02 06:05:54",
- "data_end": "2026-12-01 00:00:00",
- "data_end_latest_coin": "2026-12-01 00:00:00",
+ "run_utc": "2026-12-03 00:56:35",
+ "data_end": "2026-12-02 00:00:00",
+ "data_end_latest_coin": "2026-12-02 00:00:00",
  "previous_run_data_end": "2026-12-01 00:00:00",
  "unknown_gaps": [
   {
@@ -62,7 +62,7 @@
   }
  ],
  "health": {
-  "data_end_utc": "2026-12-01 00:00:00",
+  "data_end_utc": "2026-12-02 00:00:00",
   "download_ok": false,
   "download_problems": [
    "BTCUSDT-5m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:55 (288 bars)']",
@@ -90,20 +90,20 @@
    "LTCUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
    "LTCUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']"
   ],
-  "download_run_utc": "2026-12-02 05:18",
+  "download_run_utc": "2026-12-02 23:28",
   "lag_hours": {
-   "BTCUSDT-15m": 29.3,
-   "ETHUSDT-15m": 29.3,
-   "XRPUSDT-15m": 29.3,
-   "BNBUSDT-15m": 29.3,
-   "HYPEUSDT-15m": 29.3,
-   "LTCUSDT-15m": 29.3
+   "BTCUSDT-15m": 23.5,
+   "ETHUSDT-15m": 23.5,
+   "XRPUSDT-15m": 23.5,
+   "BNBUSDT-15m": 23.5,
+   "HYPEUSDT-15m": 23.5,
+   "LTCUSDT-15m": 23.5
   },
   "metrics_density_7d": {
-   "BTC": 0.084,
-   "ETH": 0.092,
-   "XRP": 0.085,
-   "BNB": 0.085
+   "BTC": 0.091,
+   "ETH": 0.088,
+   "XRP": 0.086,
+   "BNB": 0.087
   },
   "funding_settled_until": {
    "BTC": "2026-11-30 16:00:00",
@@ -131,32 +131,61 @@
  "x3_open": [],
  "c3_status": {
   "BTC": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "C3": false,
    "quiet": false,
-   "oi_chg_7d": 0.136579
+   "oi_chg_7d": 0.059377
   },
   "ETH": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "C3": false,
    "quiet": false,
-   "oi_chg_7d": 0.061305
+   "oi_chg_7d": 0.056259
   },
   "XRP": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "C3": false,
-   "quiet": false,
-   "oi_chg_7d": 0.02558
+   "quiet": true,
+   "oi_chg_7d": -0.001575
   },
   "BNB": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "C3": false,
    "quiet": false,
-   "oi_chg_7d": -0.014518
+   "oi_chg_7d": -0.029061
   }
  },
  "c3_record": "C3 on: 21.6% of days followed by a top-20% 7-day move vs 18.0% base (lift 1.20); no direction information (Workstream C). Information only.",
- "comp_new_signals": [],
+ "comp_new_signals": [
+  {
+   "sym": "XRP",
+   "entry_time": "2026-12-01 04:00:00",
+   "C3_at_entry": false,
+   "live": true,
+   "status": "open"
+  },
+  {
+   "sym": "ETH",
+   "entry_time": "2026-12-01 04:00:00",
+   "C3_at_entry": false,
+   "live": true,
+   "status": "open"
+  },
+  {
+   "sym": "BNB",
+   "entry_time": "2026-12-01 04:00:00",
+   "C3_at_entry": false,
+   "live": true,
+   "status": "open"
+  },
+  {
+   "sym": "BTC",
+   "entry_time": "2026-12-01 12:00:00",
+   "C3_at_entry": false,
+   "live": true,
+   "status": "open"
+  }
+ ],
  "scoreboards": {
   "G3": {
    "target": 30,
@@ -184,6 +213,6 @@
  },
  "new_rows": {
   "flag_log": 0,
-  "comp_log": 0
+  "comp_log": 4
  }
 }
