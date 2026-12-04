@@ -1,6 +1,6 @@
 {
- "run_utc": "2026-12-03 10:34:48",
- "data_end": "2026-12-02 00:00:00",
+ "run_utc": "2026-12-04 03:29:50",
+ "data_end": "2026-12-03 00:00:00",
  "data_end_latest_coin": "2026-12-03 00:00:00",
  "previous_run_data_end": "2026-12-02 00:00:00",
  "unknown_gaps": [
@@ -62,7 +62,7 @@
   }
  ],
  "health": {
-  "data_end_utc": "2026-12-02 00:00:00",
+  "data_end_utc": "2026-12-03 00:00:00",
   "download_ok": false,
   "download_problems": [
    "BTCUSDT-5m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:55 (288 bars)']",
@@ -90,20 +90,20 @@
    "LTCUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
    "LTCUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']"
   ],
-  "download_run_utc": "2026-12-03 09:45",
+  "download_run_utc": "2026-12-04 02:37",
   "lag_hours": {
-   "BTCUSDT-15m": 9.8,
-   "ETHUSDT-15m": 9.8,
-   "XRPUSDT-15m": 33.8,
-   "BNBUSDT-15m": 9.8,
-   "HYPEUSDT-15m": 9.8,
-   "LTCUSDT-15m": 33.8
+   "BTCUSDT-15m": 26.6,
+   "ETHUSDT-15m": 26.6,
+   "XRPUSDT-15m": 26.6,
+   "BNBUSDT-15m": 26.6,
+   "HYPEUSDT-15m": 26.6,
+   "LTCUSDT-15m": 26.6
   },
   "metrics_density_7d": {
-   "BTC": 0.1,
-   "ETH": 0.096,
-   "XRP": 0.096,
-   "BNB": 0.099
+   "BTC": 0.09,
+   "ETH": 0.09,
+   "XRP": 0.085,
+   "BNB": 0.09
   },
   "funding_settled_until": {
    "BTC": "2026-11-30 16:00:00",
@@ -143,10 +143,10 @@
    "oi_chg_7d": 0.113868
   },
   "XRP": {
-   "day": "2026-12-01",
+   "day": "2026-12-02",
    "C3": false,
    "quiet": true,
-   "oi_chg_7d": -0.001262
+   "oi_chg_7d": 0.019693
   },
   "BNB": {
    "day": "2026-12-02",
