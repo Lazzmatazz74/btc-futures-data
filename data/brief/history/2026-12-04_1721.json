@@ -1,0 +1,316 @@
+{
+ "run_utc": "2026-12-04 17:21:09",
+ "data_end": "2026-12-04 00:00:00",
+ "data_end_latest_coin": "2026-12-04 00:00:00",
+ "previous_run_data_end": "2026-12-03 00:00:00",
+ "unknown_gaps": [
+  {
+   "sym": "BTCUSDT",
+   "tf": "15m",
+   "first_missing": "2026-10-28 00:00:00",
+   "last_missing": "2026-10-28 23:45:00",
+   "bars": 96
+  },
+  {
+   "sym": "BTCUSDT",
+   "tf": "1h",
+   "first_missing": "2026-10-28 00:00:00",
+   "last_missing": "2026-10-28 23:00:00",
+   "bars": 24
+  },
+  {
+   "sym": "ETHUSDT",
+   "tf": "15m",
+   "first_missing": "2026-10-28 00:00:00",
+   "last_missing": "2026-10-28 23:45:00",
+   "bars": 96
+  },
+  {
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "first_missing": "2026-10-28 00:00:00",
+   "last_missing": "2026-10-28 23:00:00",
+   "bars": 24
+  },
+  {
+   "sym": "XRPUSDT",
+   "tf": "15m",
+   "first_missing": "2026-10-28 00:00:00",
+   "last_missing": "2026-10-28 23:45:00",
+   "bars": 96
+  },
+  {
+   "sym": "XRPUSDT",
+   "tf": "1h",
+   "first_missing": "2026-10-28 00:00:00",
+   "last_missing": "2026-10-28 23:00:00",
+   "bars": 24
+  },
+  {
+   "sym": "BNBUSDT",
+   "tf": "15m",
+   "first_missing": "2026-10-28 00:00:00",
+   "last_missing": "2026-10-28 23:45:00",
+   "bars": 96
+  },
+  {
+   "sym": "BNBUSDT",
+   "tf": "1h",
+   "first_missing": "2026-10-28 00:00:00",
+   "last_missing": "2026-10-28 23:00:00",
+   "bars": 24
+  }
+ ],
+ "health": {
+  "data_end_utc": "2026-12-04 00:00:00",
+  "download_ok": false,
+  "download_problems": [
+   "BTCUSDT-5m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:55 (288 bars)']",
+   "BTCUSDT-15m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:45 (96 bars)']",
+   "BTCUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
+   "BTCUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']",
+   "ETHUSDT-5m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:55 (288 bars)']",
+   "ETHUSDT-15m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:45 (96 bars)']",
+   "ETHUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
+   "ETHUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']",
+   "XRPUSDT-5m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:55 (288 bars)']",
+   "XRPUSDT-15m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:45 (96 bars)']",
+   "XRPUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
+   "XRPUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']",
+   "BNBUSDT-5m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:55 (288 bars)']",
+   "BNBUSDT-15m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:45 (96 bars)']",
+   "BNBUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
+   "BNBUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']",
+   "HYPEUSDT-5m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:55 (288 bars)']",
+   "HYPEUSDT-15m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:45 (96 bars)']",
+   "HYPEUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
+   "HYPEUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']",
+   "LTCUSDT-5m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:55 (288 bars)']",
+   "LTCUSDT-15m: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:45 (96 bars)']",
+   "LTCUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
+   "LTCUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']"
+  ],
+  "download_run_utc": "2026-12-04 16:36",
+  "lag_hours": {
+   "BTCUSDT-15m": 16.6,
+   "ETHUSDT-15m": 16.6,
+   "XRPUSDT-15m": 16.6,
+   "BNBUSDT-15m": 16.6,
+   "HYPEUSDT-15m": 16.6,
+   "LTCUSDT-15m": 16.6
+  },
+  "metrics_density_7d": {
+   "BTC": 0.094,
+   "ETH": 0.095,
+   "XRP": 0.091,
+   "BNB": 0.093
+  },
+  "funding_settled_until": {
+   "BTC": "2026-11-30 16:00:00",
+   "ETH": "2026-11-30 16:00:00",
+   "XRP": "2026-11-30 16:00:00",
+   "BNB": "2026-11-30 16:00:00"
+  }
+ },
+ "edge_gauge": {
+  "n_closed": 1038,
+  "last_exit": "2026-12-03 21:30:00",
+  "rolling30": -0.113835,
+  "rolling60": 0.071824,
+  "cusum": 26.319567,
+  "cusum_limit": 19.632888,
+  "thr30": -0.328644,
+  "thr60": -0.226033,
+  "r30_below": false,
+  "r60_below": false,
+  "cusum_over": true,
+  "cusum_last_zero_exit": "2025-10-10 21:15:00",
+  "note": "GAUGE ONLY - every historical alarm was a false alarm (edge_health_rev1); never a stop signal"
+ },
+ "x3_new_signals": [
+  {
+   "sym": "BTC",
+   "side": "short",
+   "lvl": "PW",
+   "ent": "FSB",
+   "entry_time": "2026-12-03 07:30:00",
+   "entry": 56038.6,
+   "stop": 57611.4,
+   "flags": "F5",
+   "status": "closed",
+   "R_F063": 2.978498
+  },
+  {
+   "sym": "ETH",
+   "side": "short",
+   "lvl": "PW",
+   "ent": "ACC",
+   "entry_time": "2026-12-03 09:00:00",
+   "entry": 1568.95,
+   "stop": 1648.84,
+   "flags": "F5",
+   "status": "closed",
+   "R_F063": -1.012687
+  },
+  {
+   "sym": "XRP",
+   "side": "short",
+   "lvl": "PW",
+   "ent": "FSB",
+   "entry_time": "2026-12-03 11:45:00",
+   "entry": 0.8698,
+   "stop": 0.8935,
+   "flags": "",
+   "status": "closed",
+   "R_F063": -1.023436
+  },
+  {
+   "sym": "BNB",
+   "side": "short",
+   "lvl": "PW",
+   "ent": "ACC",
+   "entry_time": "2026-12-03 13:00:00",
+   "entry": 504.15,
+   "stop": 535.41,
+   "flags": "",
+   "status": "open",
+   "R_F063": null
+  },
+  {
+   "sym": "BTC",
+   "side": "short",
+   "lvl": "SW",
+   "ent": "ACC",
+   "entry_time": "2026-12-03 13:00:00",
+   "entry": 51413.1,
+   "stop": 55992.1,
+   "flags": "F5",
+   "status": "open",
+   "R_F063": null
+  },
+  {
+   "sym": "XRP",
+   "side": "short",
+   "lvl": "SW",
+   "ent": "FSB",
+   "entry_time": "2026-12-03 18:15:00",
+   "entry": 0.8508,
+   "stop": 0.8952,
+   "flags": "",
+   "status": "open",
+   "R_F063": null
+  }
+ ],
+ "x3_open": [
+  {
+   "sym": "BNB",
+   "side": "short",
+   "entry_time": "2026-12-03 13:00:00",
+   "entry": 504.15,
+   "stop": 535.41,
+   "mark_R_F063": -0.505518
+  },
+  {
+   "sym": "BTC",
+   "side": "short",
+   "entry_time": "2026-12-03 13:00:00",
+   "entry": 51413.1,
+   "stop": 55992.1,
+   "mark_R_F063": -0.315513
+  },
+  {
+   "sym": "XRP",
+   "side": "short",
+   "entry_time": "2026-12-03 18:15:00",
+   "entry": 0.8508,
+   "stop": 0.8952,
+   "mark_R_F063": 0.001446
+  }
+ ],
+ "c3_status": {
+  "BTC": {
+   "day": "2026-12-03",
+   "C3": false,
+   "quiet": false,
+   "oi_chg_7d": 0.210524
+  },
+  "ETH": {
+   "day": "2026-12-03",
+   "C3": false,
+   "quiet": false,
+   "oi_chg_7d": 0.139233
+  },
+  "XRP": {
+   "day": "2026-12-03",
+   "C3": true,
+   "quiet": true,
+   "oi_chg_7d": 0.086125
+  },
+  "BNB": {
+   "day": "2026-12-03",
+   "C3": false,
+   "quiet": false,
+   "oi_chg_7d": 0.114756
+  }
+ },
+ "c3_record": "C3 on: 21.6% of days followed by a top-20% 7-day move vs 18.0% base (lift 1.20); no direction information (Workstream C). Information only.",
+ "comp_new_signals": [
+  {
+   "sym": "XRP",
+   "entry_time": "2026-12-01 04:00:00",
+   "C3_at_entry": false,
+   "live": false,
+   "status": "closed"
+  },
+  {
+   "sym": "ETH",
+   "entry_time": "2026-12-01 04:00:00",
+   "C3_at_entry": false,
+   "live": false,
+   "status": "closed"
+  },
+  {
+   "sym": "BNB",
+   "entry_time": "2026-12-01 04:00:00",
+   "C3_at_entry": false,
+   "live": false,
+   "status": "closed"
+  },
+  {
+   "sym": "BTC",
+   "entry_time": "2026-12-01 12:00:00",
+   "C3_at_entry": false,
+   "live": false,
+   "status": "closed"
+  }
+ ],
+ "scoreboards": {
+  "G3": {
+   "target": 30,
+   "n_live_closed": 29,
+   "take_n": 15,
+   "take_mean": 0.279091,
+   "skip_n": 14,
+   "skip_mean": 0.108145
+  },
+  "FLAGS": {
+   "target": 60,
+   "n_live_closed": 31,
+   "flagged_n": 18,
+   "flagged_mean": 0.077946,
+   "unflagged_n": 13,
+   "unflagged_mean": 0.169665
+  },
+  "C3": {
+   "target": 30,
+   "n_live_closed_C3on": 1,
+   "on_mean": -0.798797,
+   "n_live_closed_C3off": 15,
+   "off_mean": -0.756656
+  }
+ },
+ "new_rows": {
+  "flag_log": 6,
+  "comp_log": 0
+ }
+}
