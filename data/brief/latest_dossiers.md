@@ -1,4 +1,4 @@
-# X3 signal dossiers — data to 2026-12-04 00:00 UTC
+# X3 signal dossiers — data to 2026-12-05 00:00 UTC
 
 Information only — no call. The flags have NOT passed their test (Workstream B: primary p = 0.92); they must never block a trade. Live verdict after 60 live signals.
 
@@ -122,7 +122,7 @@ Information only — no call. The flags have NOT passed their test (Workstream B
 - Flags: F5 (short, DVOL high in its year)
 - Data gaps: funding after 2026-08-31 not settled (counted 0); no Hyperliquid snapshot history
 
-## XRP SHORT — SW FSB — entry 2026-12-03 18:15 UTC (OPEN)
+## XRP SHORT — SW FSB — entry 2026-12-03 18:15 UTC (closed 2026-12-04 23:00, +2.99R)
 
 | Entry | Stop | Target (3R) | Stop % | G3 | 200-DMA |
 |---|---|---|---|---|---|
