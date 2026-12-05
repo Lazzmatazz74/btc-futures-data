@@ -74,7 +74,7 @@ Information only — no call. The flags have NOT passed their test (Workstream B
 - Flags: none
 - Data gaps: funding after 2026-08-31 not settled (counted 0); no DVOL for this coin; no Hyperliquid snapshot history
 
-## BNB SHORT — PW ACC — entry 2026-12-03 13:00 UTC (OPEN)
+## BNB SHORT — PW ACC — entry 2026-12-03 13:00 UTC (closed 2026-12-04 23:00, +2.99R)
 
 | Entry | Stop | Target (3R) | Stop % | G3 | 200-DMA |
 |---|---|---|---|---|---|
