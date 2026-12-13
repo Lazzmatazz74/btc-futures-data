@@ -1,22 +1,22 @@
 {
- "run_utc": "2026-12-12 14:44:42",
+ "run_utc": "2026-12-13 13:22:44",
  "script": "live_snapshot_rev5.py",
  "hl_baseline_funding_ann_pct": 10.95,
  "note": "Information only - no forecast, no trade call.",
  "coins": {
   "BTC": {
-   "price": 48125.69,
+   "price": 47769.05,
    "price_src": "spot",
-   "archive_end_utc": "2026-12-10 23:00",
+   "archive_end_utc": "2026-12-11 23:00",
    "live_source": "spot",
-   "live_bars": 38,
-   "last_closed_bar_utc": "2026-12-12 13:00",
+   "live_bars": 37,
+   "last_closed_bar_utc": "2026-12-13 12:00",
    "levels": [
     {
      "name": "PMH",
      "kind": "month",
      "price": 81188.0,
-     "dist_pct": 68.7,
+     "dist_pct": 69.959,
      "state": "untouched",
      "src": "perp"
     },
@@ -24,7 +24,7 @@
      "name": "PWH",
      "kind": "week",
      "price": 61479.0,
-     "dist_pct": 27.747,
+     "dist_pct": 28.7,
      "state": "untouched",
      "src": "perp"
     },
@@ -32,7 +32,7 @@
      "name": "MO",
      "kind": "month",
      "price": 59586.8,
-     "dist_pct": 23.815,
+     "dist_pct": 24.739,
      "state": null,
      "src": "perp"
     },
@@ -40,7 +40,7 @@
      "name": "PML",
      "kind": "month",
      "price": 55126.7,
-     "dist_pct": 14.547,
+     "dist_pct": 15.403,
      "state": "accepted below",
      "src": "perp"
     },
@@ -48,7 +48,7 @@
      "name": "PWM",
      "kind": "week",
      "price": 51138.05,
-     "dist_pct": 6.259,
+     "dist_pct": 7.053,
      "state": null,
      "src": "perp"
     },
@@ -56,39 +56,47 @@
      "name": "MONH",
      "kind": "week",
      "price": 48750.0,
-     "dist_pct": 1.297,
+     "dist_pct": 2.054,
      "state": "accepted above",
      "src": "perp"
     },
     {
      "name": "PDH",
      "kind": "day",
-     "price": 47441.16,
-     "dist_pct": -1.422,
-     "state": "accepted above",
+     "price": 48287.99,
+     "dist_pct": 1.086,
+     "state": "swept, back inside",
+     "src": "spot"
+    },
+    {
+     "name": "DO",
+     "kind": "day",
+     "price": 47625.37,
+     "dist_pct": -0.301,
+     "state": null,
      "src": "spot"
     },
     {
      "name": "WKH",
      "kind": "week",
      "price": 47289.0,
-     "dist_pct": -1.739,
+     "dist_pct": -1.005,
      "state": "accepted above",
      "src": "perp"
     },
     {
-     "name": "DO",
+     "name": "PDL",
      "kind": "day",
-     "price": 46962.88,
-     "dist_pct": -2.416,
-     "state": null,
+     "price": 46941.81,
+     "dist_pct": -1.732,
+     "state": "untouched",
      "src": "spot"
     },
     {
      "name": "WO",
      "kind": "week",
      "price": 46403.6,
-     "dist_pct": -3.578,
+     "dist_pct": -2.858,
      "state": null,
      "src": "perp"
     },
@@ -96,23 +104,15 @@
      "name": "MONL",
      "kind": "week",
      "price": 45850.4,
-     "dist_pct": -4.728,
+     "dist_pct": -4.017,
      "state": "swept, back inside",
      "src": "perp"
-    },
-    {
-     "name": "PDL",
-     "kind": "day",
-     "price": 45649.23,
-     "dist_pct": -5.146,
-     "state": "untouched",
-     "src": "spot"
     },
     {
      "name": "PWL",
      "kind": "week",
      "price": 40797.1,
-     "dist_pct": -15.228,
+     "dist_pct": -14.595,
      "state": "untouched",
      "src": "perp"
     },
@@ -120,64 +120,64 @@
      "name": "WKL",
      "kind": "week",
      "price": 40797.1,
-     "dist_pct": -15.228,
+     "dist_pct": -14.595,
      "state": "untouched",
      "src": "perp"
     }
    ],
    "nearest_above": [
+    "PDH",
     "MONH",
-    "PWM",
-    "PML"
+    "PWM"
    ],
    "nearest_below": [
-    "PDH",
+    "DO",
     "WKH",
-    "DO"
+    "PDL"
    ],
    "yesterday_daily_levels": [
     {
      "name": "PDH",
-     "price": 50403.9,
-     "state": "untouched",
+     "price": 47470.5,
+     "state": "accepted above",
      "src": "perp"
     },
     {
      "name": "PDL",
-     "price": 46666.6,
-     "state": "swept, back inside",
+     "price": 45620.9,
+     "state": "untouched",
      "src": "perp"
     }
    ],
    "vol": {
-    "yesterday_utc": "2026-12-11",
+    "yesterday_utc": "2026-12-12",
     "yesterday_src": "spot",
-    "yesterday_range_pct": 3.819,
-    "avg20_range_pct": 6.899,
-    "atr14_pct": 8.521,
-    "yesterday_pctile_90d": 61.1,
-    "yesterday_change_pct": 0.089
+    "yesterday_range_pct": 2.866,
+    "avg20_range_pct": 6.807,
+    "atr14_pct": 8.412,
+    "yesterday_pctile_90d": 45.6,
+    "yesterday_change_pct": 1.411
    },
    "spot_perp_gap_30d": {
     "days": 30,
     "median_abs_pct_high": 0.0361,
-    "median_abs_pct_low": 0.0579,
+    "median_abs_pct_low": 0.0601,
     "median_abs_pct_close": 0.05
    }
   },
   "ETH": {
-   "price": 1473.49,
+   "price": 1474.32,
    "price_src": "spot",
-   "archive_end_utc": "2026-12-10 23:00",
+   "archive_end_utc": "2026-12-11 23:00",
    "live_source": "spot",
-   "live_bars": 38,
-   "last_closed_bar_utc": "2026-12-12 13:00",
+   "live_bars": 37,
+   "last_closed_bar_utc": "2026-12-13 12:00",
    "levels": [
     {
      "name": "PMH",
      "kind": "month",
      "price": 2449.95,
-     "dist_pct": 66.269,
+     "dist_pct": 66.175,
      "state": "untouched",
      "src": "perp"
     },
@@ -185,7 +185,7 @@
      "name": "PWH",
      "kind": "week",
      "price": 1725.9,
-     "dist_pct": 17.13,
+     "dist_pct": 17.064,
      "state": "untouched",
      "src": "perp"
     },
@@ -193,7 +193,7 @@
      "name": "MO",
      "kind": "month",
      "price": 1664.88,
-     "dist_pct": 12.989,
+     "dist_pct": 12.925,
      "state": null,
      "src": "perp"
     },
@@ -201,7 +201,7 @@
      "name": "PML",
      "kind": "month",
      "price": 1536.1,
-     "dist_pct": 4.249,
+     "dist_pct": 4.19,
      "state": "accepted below",
      "src": "perp"
     },
@@ -209,7 +209,7 @@
      "name": "MONH",
      "kind": "week",
      "price": 1517.7,
-     "dist_pct": 3.0,
+     "dist_pct": 2.942,
      "state": "swept, back inside",
      "src": "perp"
     },
@@ -217,39 +217,47 @@
      "name": "PWM",
      "kind": "week",
      "price": 1484.28,
-     "dist_pct": 0.732,
+     "dist_pct": 0.676,
      "state": null,
      "src": "perp"
     },
     {
      "name": "PDH",
      "kind": "day",
-     "price": 1467.44,
-     "dist_pct": -0.411,
-     "state": "beyond, not accepted yet",
+     "price": 1479.44,
+     "dist_pct": 0.347,
+     "state": "accepted above",
      "src": "spot"
     },
     {
      "name": "WKH",
      "kind": "week",
      "price": 1463.95,
-     "dist_pct": -0.647,
+     "dist_pct": -0.703,
      "state": "accepted above",
      "src": "perp"
     },
     {
      "name": "DO",
      "kind": "day",
-     "price": 1449.67,
-     "dist_pct": -1.617,
+     "price": 1458.35,
+     "dist_pct": -1.083,
      "state": null,
+     "src": "spot"
+    },
+    {
+     "name": "PDL",
+     "kind": "day",
+     "price": 1449.23,
+     "dist_pct": -1.702,
+     "state": "untouched",
      "src": "spot"
     },
     {
      "name": "WO",
      "kind": "week",
      "price": 1431.57,
-     "dist_pct": -2.845,
+     "dist_pct": -2.9,
      "state": null,
      "src": "perp"
     },
@@ -257,23 +265,15 @@
      "name": "MONL",
      "kind": "week",
      "price": 1415.33,
-     "dist_pct": -3.947,
+     "dist_pct": -4.001,
      "state": "swept, back inside",
      "src": "perp"
-    },
-    {
-     "name": "PDL",
-     "kind": "day",
-     "price": 1411.77,
-     "dist_pct": -4.189,
-     "state": "untouched",
-     "src": "spot"
     },
     {
      "name": "PWL",
      "kind": "week",
      "price": 1242.66,
-     "dist_pct": -15.666,
+     "dist_pct": -15.713,
      "state": "untouched",
      "src": "perp"
     },
@@ -281,64 +281,64 @@
      "name": "WKL",
      "kind": "week",
      "price": 1242.66,
-     "dist_pct": -15.666,
+     "dist_pct": -15.713,
      "state": "untouched",
      "src": "perp"
     }
    ],
    "nearest_above": [
+    "PDH",
     "PWM",
-    "MONH",
-    "PML"
+    "MONH"
    ],
    "nearest_below": [
-    "PDH",
     "WKH",
-    "DO"
+    "DO",
+    "PDL"
    ],
    "yesterday_daily_levels": [
     {
      "name": "PDH",
-     "price": 1509.78,
-     "state": "untouched",
+     "price": 1466.95,
+     "state": "swept, back inside",
      "src": "perp"
     },
     {
      "name": "PDL",
-     "price": 1435.28,
-     "state": "swept, back inside",
+     "price": 1410.55,
+     "state": "untouched",
      "src": "perp"
     }
    ],
    "vol": {
-    "yesterday_utc": "2026-12-11",
+    "yesterday_utc": "2026-12-12",
     "yesterday_src": "spot",
-    "yesterday_range_pct": 3.841,
-    "avg20_range_pct": 6.874,
-    "atr14_pct": 7.819,
-    "yesterday_pctile_90d": 45.6,
-    "yesterday_change_pct": 0.019
+    "yesterday_range_pct": 2.084,
+    "avg20_range_pct": 6.729,
+    "atr14_pct": 7.735,
+    "yesterday_pctile_90d": 13.3,
+    "yesterday_change_pct": 0.599
    },
    "spot_perp_gap_30d": {
     "days": 30,
-    "median_abs_pct_high": 0.0322,
-    "median_abs_pct_low": 0.0698,
+    "median_abs_pct_high": 0.0334,
+    "median_abs_pct_low": 0.0732,
     "median_abs_pct_close": 0.0462
    }
   },
   "XRP": {
-   "price": 0.787,
+   "price": 0.7835,
    "price_src": "spot",
-   "archive_end_utc": "2026-12-10 23:00",
+   "archive_end_utc": "2026-12-11 23:00",
    "live_source": "spot",
-   "live_bars": 38,
-   "last_closed_bar_utc": "2026-12-12 13:00",
+   "live_bars": 37,
+   "last_closed_bar_utc": "2026-12-13 12:00",
    "levels": [
     {
      "name": "PMH",
      "kind": "month",
      "price": 1.3424,
-     "dist_pct": 70.572,
+     "dist_pct": 71.334,
      "state": "untouched",
      "src": "perp"
     },
@@ -346,7 +346,7 @@
      "name": "PWH",
      "kind": "week",
      "price": 0.9638,
-     "dist_pct": 22.465,
+     "dist_pct": 23.012,
      "state": "untouched",
      "src": "perp"
     },
@@ -354,7 +354,7 @@
      "name": "MO",
      "kind": "month",
      "price": 0.9428,
-     "dist_pct": 19.797,
+     "dist_pct": 20.332,
      "state": null,
      "src": "perp"
     },
@@ -362,7 +362,7 @@
      "name": "PML",
      "kind": "month",
      "price": 0.8591,
-     "dist_pct": 9.161,
+     "dist_pct": 9.649,
      "state": "accepted below",
      "src": "perp"
     },
@@ -370,7 +370,7 @@
      "name": "MONH",
      "kind": "week",
      "price": 0.8157,
-     "dist_pct": 3.647,
+     "dist_pct": 4.11,
      "state": "swept, back inside",
      "src": "perp"
     },
@@ -378,39 +378,47 @@
      "name": "PWM",
      "kind": "week",
      "price": 0.80345,
-     "dist_pct": 2.09,
+     "dist_pct": 2.546,
      "state": null,
      "src": "perp"
     },
     {
      "name": "PDH",
      "kind": "day",
-     "price": 0.7865,
-     "dist_pct": -0.064,
-     "state": "untouched",
+     "price": 0.788,
+     "dist_pct": 0.574,
+     "state": "swept, back inside",
      "src": "spot"
     },
     {
      "name": "WKH",
      "kind": "week",
      "price": 0.7858,
-     "dist_pct": -0.152,
+     "dist_pct": 0.294,
      "state": "accepted above",
      "src": "perp"
     },
     {
      "name": "DO",
      "kind": "day",
-     "price": 0.7747,
-     "dist_pct": -1.563,
+     "price": 0.7776,
+     "dist_pct": -0.753,
      "state": null,
+     "src": "spot"
+    },
+    {
+     "name": "PDL",
+     "kind": "day",
+     "price": 0.7736,
+     "dist_pct": -1.264,
+     "state": "untouched",
      "src": "spot"
     },
     {
      "name": "WO",
      "kind": "week",
      "price": 0.7694,
-     "dist_pct": -2.236,
+     "dist_pct": -1.8,
      "state": null,
      "src": "perp"
     },
@@ -418,23 +426,15 @@
      "name": "MONL",
      "kind": "week",
      "price": 0.7633,
-     "dist_pct": -3.011,
+     "dist_pct": -2.578,
      "state": "swept, back inside",
      "src": "perp"
-    },
-    {
-     "name": "PDL",
-     "kind": "day",
-     "price": 0.7604,
-     "dist_pct": -3.38,
-     "state": "untouched",
-     "src": "spot"
     },
     {
      "name": "WKL",
      "kind": "week",
      "price": 0.6992,
-     "dist_pct": -11.156,
+     "dist_pct": -10.759,
      "state": "untouched",
      "src": "perp"
     },
@@ -442,43 +442,43 @@
      "name": "PWL",
      "kind": "week",
      "price": 0.6431,
-     "dist_pct": -18.285,
+     "dist_pct": -17.92,
      "state": "untouched",
      "src": "perp"
     }
    ],
    "nearest_above": [
-    "PWM",
-    "MONH",
-    "PML"
+    "WKH",
+    "PDH",
+    "PWM"
    ],
    "nearest_below": [
-    "PDH",
-    "WKH",
-    "DO"
+    "DO",
+    "PDL",
+    "WO"
    ],
    "yesterday_daily_levels": [
     {
      "name": "PDH",
-     "price": 0.8182,
-     "state": "untouched",
+     "price": 0.7862,
+     "state": "swept, back inside",
      "src": "perp"
     },
     {
      "name": "PDL",
-     "price": 0.7762,
-     "state": "accepted below",
+     "price": 0.7597,
+     "state": "untouched",
      "src": "perp"
     }
    ],
    "vol": {
-    "yesterday_utc": "2026-12-11",
+    "yesterday_utc": "2026-12-12",
     "yesterday_src": "spot",
-    "yesterday_range_pct": 3.342,
-    "avg20_range_pct": 6.587,
-    "atr14_pct": 7.382,
-    "yesterday_pctile_90d": 28.9,
-    "yesterday_change_pct": -0.807
+    "yesterday_range_pct": 1.859,
+    "avg20_range_pct": 6.536,
+    "atr14_pct": 7.28,
+    "yesterday_pctile_90d": 4.4,
+    "yesterday_change_pct": 0.374
    },
    "spot_perp_gap_30d": {
     "days": 30,
@@ -488,18 +488,18 @@
    }
   },
   "BNB": {
-   "price": 453.05,
+   "price": 450.64,
    "price_src": "spot",
-   "archive_end_utc": "2026-12-10 23:00",
+   "archive_end_utc": "2026-12-11 23:00",
    "live_source": "spot",
-   "live_bars": 38,
-   "last_closed_bar_utc": "2026-12-12 13:00",
+   "live_bars": 37,
+   "last_closed_bar_utc": "2026-12-13 12:00",
    "levels": [
     {
      "name": "PMH",
      "kind": "month",
      "price": 723.99,
-     "dist_pct": 59.804,
+     "dist_pct": 60.658,
      "state": "untouched",
      "src": "perp"
     },
@@ -507,7 +507,7 @@
      "name": "PWH",
      "kind": "week",
      "price": 574.77,
-     "dist_pct": 26.867,
+     "dist_pct": 27.545,
      "state": "untouched",
      "src": "perp"
     },
@@ -515,7 +515,7 @@
      "name": "MO",
      "kind": "month",
      "price": 555.08,
-     "dist_pct": 22.521,
+     "dist_pct": 23.176,
      "state": null,
      "src": "perp"
     },
@@ -523,7 +523,7 @@
      "name": "PML",
      "kind": "month",
      "price": 503.43,
-     "dist_pct": 11.12,
+     "dist_pct": 11.714,
      "state": "accepted below",
      "src": "perp"
     },
@@ -531,7 +531,7 @@
      "name": "PWM",
      "kind": "week",
      "price": 486.66,
-     "dist_pct": 7.419,
+     "dist_pct": 7.993,
      "state": null,
      "src": "perp"
     },
@@ -539,7 +539,7 @@
      "name": "MONH",
      "kind": "week",
      "price": 468.93,
-     "dist_pct": 3.505,
+     "dist_pct": 4.059,
      "state": "untouched",
      "src": "perp"
     },
@@ -547,7 +547,7 @@
      "name": "WKH",
      "kind": "week",
      "price": 465.58,
-     "dist_pct": 2.766,
+     "dist_pct": 3.315,
      "state": "swept, back inside",
      "src": "perp"
     },
@@ -555,47 +555,47 @@
      "name": "WO",
      "kind": "week",
      "price": 458.71,
-     "dist_pct": 1.249,
+     "dist_pct": 1.791,
      "state": null,
      "src": "perp"
     },
     {
      "name": "PDH",
      "kind": "day",
-     "price": 445.99,
-     "dist_pct": -1.558,
+     "price": 453.62,
+     "dist_pct": 0.661,
      "state": "accepted above",
      "src": "spot"
     },
     {
      "name": "DO",
      "kind": "day",
-     "price": 445.79,
-     "dist_pct": -1.602,
+     "price": 449.78,
+     "dist_pct": -0.191,
      "state": null,
+     "src": "spot"
+    },
+    {
+     "name": "PDL",
+     "kind": "day",
+     "price": 445.48,
+     "dist_pct": -1.145,
+     "state": "untouched",
      "src": "spot"
     },
     {
      "name": "MONL",
      "kind": "week",
      "price": 444.54,
-     "dist_pct": -1.878,
+     "dist_pct": -1.354,
      "state": "accepted below",
      "src": "perp"
-    },
-    {
-     "name": "PDL",
-     "kind": "day",
-     "price": 433.1,
-     "dist_pct": -4.403,
-     "state": "untouched",
-     "src": "spot"
     },
     {
      "name": "WKL",
      "kind": "week",
      "price": 404.27,
-     "dist_pct": -10.767,
+     "dist_pct": -10.29,
      "state": "untouched",
      "src": "perp"
     },
@@ -603,329 +603,7 @@
      "name": "PWL",
      "kind": "week",
      "price": 398.55,
-     "dist_pct": -12.03,
-     "state": "untouched",
-     "src": "perp"
-    }
-   ],
-   "nearest_above": [
-    "WO",
-    "WKH",
-    "MONH"
-   ],
-   "nearest_below": [
-    "PDH",
-    "DO",
-    "MONL"
-   ],
-   "yesterday_daily_levels": [
-    {
-     "name": "PDH",
-     "price": 458.34,
-     "state": "untouched",
-     "src": "perp"
-    },
-    {
-     "name": "PDL",
-     "price": 437.46,
-     "state": "swept, back inside",
-     "src": "perp"
-    }
-   ],
-   "vol": {
-    "yesterday_utc": "2026-12-11",
-    "yesterday_src": "spot",
-    "yesterday_range_pct": 2.925,
-    "avg20_range_pct": 6.087,
-    "atr14_pct": 7.463,
-    "yesterday_pctile_90d": 42.2,
-    "yesterday_change_pct": 1.148
-   },
-   "spot_perp_gap_30d": {
-    "days": 30,
-    "median_abs_pct_high": 0.0542,
-    "median_abs_pct_low": 0.0374,
-    "median_abs_pct_close": 0.0396
-   }
-  },
-  "LTC": {
-   "price": 39.82,
-   "price_src": "spot",
-   "archive_end_utc": "2026-12-10 23:00",
-   "live_source": "spot",
-   "live_bars": 38,
-   "last_closed_bar_utc": "2026-12-12 13:00",
-   "levels": [
-    {
-     "name": "PMH",
-     "kind": "month",
-     "price": 57.06,
-     "dist_pct": 43.295,
-     "state": "untouched",
-     "src": "perp"
-    },
-    {
-     "name": "PWH",
-     "kind": "week",
-     "price": 44.35,
-     "dist_pct": 11.376,
-     "state": "untouched",
-     "src": "perp"
-    },
-    {
-     "name": "MO",
-     "kind": "month",
-     "price": 43.86,
-     "dist_pct": 10.146,
-     "state": null,
-     "src": "perp"
-    },
-    {
-     "name": "PDH",
-     "kind": "day",
-     "price": 40.7,
-     "dist_pct": 2.21,
-     "state": "untouched",
-     "src": "spot"
-    },
-    {
-     "name": "DO",
-     "kind": "day",
-     "price": 38.67,
-     "dist_pct": -2.888,
-     "state": null,
-     "src": "spot"
-    },
-    {
-     "name": "PWM",
-     "kind": "week",
-     "price": 37.68,
-     "dist_pct": -5.374,
-     "state": null,
-     "src": "perp"
-    },
-    {
-     "name": "PML",
-     "kind": "month",
-     "price": 37.4,
-     "dist_pct": -6.077,
-     "state": "accepted below",
-     "src": "perp"
-    },
-    {
-     "name": "PDL",
-     "kind": "day",
-     "price": 35.88,
-     "dist_pct": -9.895,
-     "state": "untouched",
-     "src": "spot"
-    },
-    {
-     "name": "MONH",
-     "kind": "week",
-     "price": 35.88,
-     "dist_pct": -9.895,
-     "state": "accepted above",
-     "src": "perp"
-    },
-    {
-     "name": "WKH",
-     "kind": "week",
-     "price": 34.8,
-     "dist_pct": -12.607,
-     "state": "accepted above",
-     "src": "perp"
-    },
-    {
-     "name": "WO",
-     "kind": "week",
-     "price": 34.69,
-     "dist_pct": -12.883,
-     "state": null,
-     "src": "perp"
-    },
-    {
-     "name": "MONL",
-     "kind": "week",
-     "price": 34.41,
-     "dist_pct": -13.586,
-     "state": "swept, back inside",
-     "src": "perp"
-    },
-    {
-     "name": "WKL",
-     "kind": "week",
-     "price": 31.12,
-     "dist_pct": -21.848,
-     "state": "untouched",
-     "src": "perp"
-    },
-    {
-     "name": "PWL",
-     "kind": "week",
-     "price": 31.01,
-     "dist_pct": -22.125,
-     "state": "untouched",
-     "src": "perp"
-    }
-   ],
-   "nearest_above": [
-    "PDH",
-    "MO",
-    "PWH"
-   ],
-   "nearest_below": [
-    "DO",
-    "PWM",
-    "PML"
-   ],
-   "yesterday_daily_levels": [
-    {
-     "name": "PDH",
-     "price": 36.48,
-     "state": "accepted above",
-     "src": "perp"
-    },
-    {
-     "name": "PDL",
-     "price": 35.12,
-     "state": "untouched",
-     "src": "perp"
-    }
-   ],
-   "vol": {
-    "yesterday_utc": "2026-12-11",
-    "yesterday_src": "spot",
-    "yesterday_range_pct": 13.389,
-    "avg20_range_pct": 7.019,
-    "atr14_pct": 7.413,
-    "yesterday_pctile_90d": 96.7,
-    "yesterday_change_pct": 7.417
-   },
-   "spot_perp_gap_30d": {
-    "days": 30,
-    "median_abs_pct_high": 0.0632,
-    "median_abs_pct_low": 0.0756,
-    "median_abs_pct_close": 0.0805
-   }
-  },
-  "HYPE": {
-   "price": 60.38,
-   "price_src": "spot",
-   "archive_end_utc": "2026-12-10 23:00",
-   "live_source": "spot",
-   "live_bars": 38,
-   "last_closed_bar_utc": "2026-12-12 13:00",
-   "levels": [
-    {
-     "name": "PMH",
-     "kind": "month",
-     "price": 89.068,
-     "dist_pct": 47.512,
-     "state": "untouched",
-     "src": "perp"
-    },
-    {
-     "name": "PWH",
-     "kind": "week",
-     "price": 72.176,
-     "dist_pct": 19.536,
-     "state": "untouched",
-     "src": "perp"
-    },
-    {
-     "name": "MO",
-     "kind": "month",
-     "price": 68.008,
-     "dist_pct": 12.633,
-     "state": null,
-     "src": "perp"
-    },
-    {
-     "name": "PWM",
-     "kind": "week",
-     "price": 63.3965,
-     "dist_pct": 4.996,
-     "state": null,
-     "src": "perp"
-    },
-    {
-     "name": "MONH",
-     "kind": "week",
-     "price": 63.39,
-     "dist_pct": 4.985,
-     "state": "accepted above",
-     "src": "perp"
-    },
-    {
-     "name": "WKH",
-     "kind": "week",
-     "price": 63.339,
-     "dist_pct": 4.901,
-     "state": "accepted above",
-     "src": "perp"
-    },
-    {
-     "name": "WO",
-     "kind": "week",
-     "price": 62.417,
-     "dist_pct": 3.374,
-     "state": null,
-     "src": "perp"
-    },
-    {
-     "name": "PDH",
-     "kind": "day",
-     "price": 60.52,
-     "dist_pct": 0.232,
-     "state": "swept, back inside",
-     "src": "spot"
-    },
-    {
-     "name": "DO",
-     "kind": "day",
-     "price": 59.83,
-     "dist_pct": -0.911,
-     "state": null,
-     "src": "spot"
-    },
-    {
-     "name": "PDL",
-     "kind": "day",
-     "price": 57.55,
-     "dist_pct": -4.687,
-     "state": "untouched",
-     "src": "spot"
-    },
-    {
-     "name": "MONL",
-     "kind": "week",
-     "price": 57.169,
-     "dist_pct": -5.318,
-     "state": "untouched",
-     "src": "perp"
-    },
-    {
-     "name": "PML",
-     "kind": "month",
-     "price": 55.803,
-     "dist_pct": -7.58,
-     "state": "swept, back inside",
-     "src": "perp"
-    },
-    {
-     "name": "PWL",
-     "kind": "week",
-     "price": 54.617,
-     "dist_pct": -9.545,
-     "state": "untouched",
-     "src": "perp"
-    },
-    {
-     "name": "WKL",
-     "kind": "week",
-     "price": 54.617,
-     "dist_pct": -9.545,
+     "dist_pct": -11.559,
      "state": "untouched",
      "src": "perp"
     }
@@ -943,180 +621,502 @@
    "yesterday_daily_levels": [
     {
      "name": "PDH",
-     "price": 64.7,
+     "price": 446.18,
+     "state": "accepted above",
+     "src": "perp"
+    },
+    {
+     "name": "PDL",
+     "price": 433.12,
+     "state": "untouched",
+     "src": "perp"
+    }
+   ],
+   "vol": {
+    "yesterday_utc": "2026-12-12",
+    "yesterday_src": "spot",
+    "yesterday_range_pct": 1.826,
+    "avg20_range_pct": 5.963,
+    "atr14_pct": 7.379,
+    "yesterday_pctile_90d": 14.4,
+    "yesterday_change_pct": 0.895
+   },
+   "spot_perp_gap_30d": {
+    "days": 30,
+    "median_abs_pct_high": 0.0489,
+    "median_abs_pct_low": 0.0369,
+    "median_abs_pct_close": 0.0396
+   }
+  },
+  "LTC": {
+   "price": 39.98,
+   "price_src": "spot",
+   "archive_end_utc": "2026-12-11 23:00",
+   "live_source": "spot",
+   "live_bars": 37,
+   "last_closed_bar_utc": "2026-12-13 12:00",
+   "levels": [
+    {
+     "name": "PMH",
+     "kind": "month",
+     "price": 57.06,
+     "dist_pct": 42.721,
+     "state": "untouched",
+     "src": "perp"
+    },
+    {
+     "name": "PWH",
+     "kind": "week",
+     "price": 44.35,
+     "dist_pct": 10.93,
+     "state": "untouched",
+     "src": "perp"
+    },
+    {
+     "name": "MO",
+     "kind": "month",
+     "price": 43.86,
+     "dist_pct": 9.705,
+     "state": null,
+     "src": "perp"
+    },
+    {
+     "name": "PDH",
+     "kind": "day",
+     "price": 40.2,
+     "dist_pct": 0.55,
+     "state": "beyond, not accepted yet",
+     "src": "spot"
+    },
+    {
+     "name": "DO",
+     "kind": "day",
+     "price": 39.84,
+     "dist_pct": -0.35,
+     "state": null,
+     "src": "spot"
+    },
+    {
+     "name": "PDL",
+     "kind": "day",
+     "price": 37.75,
+     "dist_pct": -5.578,
+     "state": "untouched",
+     "src": "spot"
+    },
+    {
+     "name": "PWM",
+     "kind": "week",
+     "price": 37.68,
+     "dist_pct": -5.753,
+     "state": null,
+     "src": "perp"
+    },
+    {
+     "name": "PML",
+     "kind": "month",
+     "price": 37.4,
+     "dist_pct": -6.453,
+     "state": "accepted below",
+     "src": "perp"
+    },
+    {
+     "name": "MONH",
+     "kind": "week",
+     "price": 35.88,
+     "dist_pct": -10.255,
+     "state": "accepted above",
+     "src": "perp"
+    },
+    {
+     "name": "WKH",
+     "kind": "week",
+     "price": 34.8,
+     "dist_pct": -12.956,
+     "state": "accepted above",
+     "src": "perp"
+    },
+    {
+     "name": "WO",
+     "kind": "week",
+     "price": 34.69,
+     "dist_pct": -13.232,
+     "state": null,
+     "src": "perp"
+    },
+    {
+     "name": "MONL",
+     "kind": "week",
+     "price": 34.41,
+     "dist_pct": -13.932,
+     "state": "swept, back inside",
+     "src": "perp"
+    },
+    {
+     "name": "WKL",
+     "kind": "week",
+     "price": 31.12,
+     "dist_pct": -22.161,
+     "state": "untouched",
+     "src": "perp"
+    },
+    {
+     "name": "PWL",
+     "kind": "week",
+     "price": 31.01,
+     "dist_pct": -22.436,
+     "state": "untouched",
+     "src": "perp"
+    }
+   ],
+   "nearest_above": [
+    "PDH",
+    "MO",
+    "PWH"
+   ],
+   "nearest_below": [
+    "DO",
+    "PDL",
+    "PWM"
+   ],
+   "yesterday_daily_levels": [
+    {
+     "name": "PDH",
+     "price": 40.65,
      "state": "untouched",
      "src": "perp"
     },
     {
      "name": "PDL",
-     "price": 60.012,
-     "state": "accepted below",
+     "price": 35.87,
+     "state": "untouched",
      "src": "perp"
     }
    ],
    "vol": {
-    "yesterday_utc": "2026-12-11",
+    "yesterday_utc": "2026-12-12",
     "yesterday_src": "spot",
-    "yesterday_range_pct": 4.929,
-    "avg20_range_pct": 8.715,
-    "atr14_pct": 9.214,
-    "yesterday_pctile_90d": 34.4,
-    "yesterday_change_pct": -0.714
+    "yesterday_range_pct": 6.336,
+    "avg20_range_pct": 7.161,
+    "atr14_pct": 7.218,
+    "yesterday_pctile_90d": 68.9,
+    "yesterday_change_pct": 3.026
+   },
+   "spot_perp_gap_30d": {
+    "days": 30,
+    "median_abs_pct_high": 0.0661,
+    "median_abs_pct_low": 0.0728,
+    "median_abs_pct_close": 0.0805
+   }
+  },
+  "HYPE": {
+   "price": 61.21,
+   "price_src": "spot",
+   "archive_end_utc": "2026-12-11 23:00",
+   "live_source": "spot",
+   "live_bars": 37,
+   "last_closed_bar_utc": "2026-12-13 12:00",
+   "levels": [
+    {
+     "name": "PMH",
+     "kind": "month",
+     "price": 89.068,
+     "dist_pct": 45.512,
+     "state": "untouched",
+     "src": "perp"
+    },
+    {
+     "name": "PWH",
+     "kind": "week",
+     "price": 72.176,
+     "dist_pct": 17.915,
+     "state": "untouched",
+     "src": "perp"
+    },
+    {
+     "name": "MO",
+     "kind": "month",
+     "price": 68.008,
+     "dist_pct": 11.106,
+     "state": null,
+     "src": "perp"
+    },
+    {
+     "name": "PWM",
+     "kind": "week",
+     "price": 63.3965,
+     "dist_pct": 3.572,
+     "state": null,
+     "src": "perp"
+    },
+    {
+     "name": "MONH",
+     "kind": "week",
+     "price": 63.39,
+     "dist_pct": 3.562,
+     "state": "accepted above",
+     "src": "perp"
+    },
+    {
+     "name": "WKH",
+     "kind": "week",
+     "price": 63.339,
+     "dist_pct": 3.478,
+     "state": "accepted above",
+     "src": "perp"
+    },
+    {
+     "name": "WO",
+     "kind": "week",
+     "price": 62.417,
+     "dist_pct": 1.972,
+     "state": null,
+     "src": "perp"
+    },
+    {
+     "name": "PDH",
+     "kind": "day",
+     "price": 60.66,
+     "dist_pct": -0.899,
+     "state": "accepted above",
+     "src": "spot"
+    },
+    {
+     "name": "DO",
+     "kind": "day",
+     "price": 59.31,
+     "dist_pct": -3.104,
+     "state": null,
+     "src": "spot"
+    },
+    {
+     "name": "PDL",
+     "kind": "day",
+     "price": 59.16,
+     "dist_pct": -3.349,
+     "state": "swept, back inside",
+     "src": "spot"
+    },
+    {
+     "name": "MONL",
+     "kind": "week",
+     "price": 57.169,
+     "dist_pct": -6.602,
+     "state": "untouched",
+     "src": "perp"
+    },
+    {
+     "name": "PML",
+     "kind": "month",
+     "price": 55.803,
+     "dist_pct": -8.834,
+     "state": "swept, back inside",
+     "src": "perp"
+    },
+    {
+     "name": "PWL",
+     "kind": "week",
+     "price": 54.617,
+     "dist_pct": -10.771,
+     "state": "untouched",
+     "src": "perp"
+    },
+    {
+     "name": "WKL",
+     "kind": "week",
+     "price": 54.617,
+     "dist_pct": -10.771,
+     "state": "untouched",
+     "src": "perp"
+    }
+   ],
+   "nearest_above": [
+    "WO",
+    "WKH",
+    "MONH"
+   ],
+   "nearest_below": [
+    "PDH",
+    "DO",
+    "PDL"
+   ],
+   "yesterday_daily_levels": [
+    {
+     "name": "PDH",
+     "price": 60.516,
+     "state": "swept, back inside",
+     "src": "perp"
+    },
+    {
+     "name": "PDL",
+     "price": 57.511,
+     "state": "untouched",
+     "src": "perp"
+    }
+   ],
+   "vol": {
+    "yesterday_utc": "2026-12-12",
+    "yesterday_src": "spot",
+    "yesterday_range_pct": 2.507,
+    "avg20_range_pct": 8.532,
+    "atr14_pct": 9.141,
+    "yesterday_pctile_90d": 3.3,
+    "yesterday_change_pct": -0.886
    },
    "spot_perp_gap_30d": {
     "days": 30,
     "median_abs_pct_high": 0.0377,
-    "median_abs_pct_low": 0.0631,
-    "median_abs_pct_close": 0.0494
+    "median_abs_pct_low": 0.0659,
+    "median_abs_pct_close": 0.0471
    }
   }
  },
  "positioning": {
   "BTC": {
    "hl": {
-    "funding_hourly": 1.25e-05,
-    "funding_ann_pct": 10.95,
-    "oi_coins": 45665.34,
-    "oi_usd": 2196183068.0,
-    "premium_pct": -0.0603,
-    "chg_24h_pct": 4.757,
-    "mark": 48093.0
+    "funding_hourly": 3.8736e-06,
+    "funding_ann_pct": 3.39,
+    "oi_coins": 43686.87,
+    "oi_usd": 2085873063.0,
+    "premium_pct": -0.0452,
+    "chg_24h_pct": -0.238,
+    "mark": 47746.0
    },
    "okx": {
-    "funding_8h_pct": 0.00156,
-    "funding_ann_pct": 1.71,
-    "oi_usd": 1566100416.0,
-    "oi_all_usd": 2296549654.0,
-    "oi_chg_24h_pct": 8.77,
+    "funding_8h_pct": 0.00068,
+    "funding_ann_pct": 0.75,
+    "oi_usd": 1559824296.0,
+    "oi_all_usd": 2281605265.0,
+    "oi_chg_24h_pct": 1.43,
     "oi_chg_24h_from_to_utc": [
-     "2026-12-11 14:00",
-     "2026-12-12 14:00"
+     "2026-12-12 13:00",
+     "2026-12-13 13:00"
     ],
     "oi_chg_24h_zero_rows": 0,
-    "oi_chg_7d_pct": -20.96,
+    "oi_chg_7d_pct": 2.1,
     "oi_chg_7d_from_to_utc": [
-     "2026-12-04 16:00",
-     "2026-12-11 16:00"
+     "2026-12-05 16:00",
+     "2026-12-12 16:00"
     ],
     "oi_chg_7d_zero_rows": 0
    },
    "coinbase_premium": {
-    "hour_utc": "2026-12-12 13:00",
-    "pct": -0.027
+    "hour_utc": "2026-12-13 12:00",
+    "pct": -0.0574
    }
   },
   "ETH": {
    "hl": {
-    "funding_hourly": 7.0297e-06,
-    "funding_ann_pct": 6.16,
-    "oi_coins": 766107.79,
-    "oi_usd": 1128246947.0,
-    "premium_pct": -0.0523,
-    "chg_24h_pct": 3.682,
-    "mark": 1472.7
+    "funding_hourly": 1.25e-05,
+    "funding_ann_pct": 10.95,
+    "oi_coins": 760146.59,
+    "oi_usd": 1120380060.0,
+    "premium_pct": -0.0278,
+    "chg_24h_pct": 0.381,
+    "mark": 1473.9
    },
    "okx": {
-    "funding_8h_pct": 0.00096,
-    "funding_ann_pct": 1.05,
-    "oi_usd": 989974246.0,
-    "oi_all_usd": 1247899029.0,
-    "oi_chg_24h_pct": 3.03,
+    "funding_8h_pct": 0.002,
+    "funding_ann_pct": 2.19,
+    "oi_usd": 1050226498.0,
+    "oi_all_usd": 1308836132.0,
+    "oi_chg_24h_pct": 4.86,
     "oi_chg_24h_from_to_utc": [
-     "2026-12-11 14:00",
-     "2026-12-12 14:00"
+     "2026-12-12 13:00",
+     "2026-12-13 13:00"
     ],
     "oi_chg_24h_zero_rows": 0,
-    "oi_chg_7d_pct": -13.67,
+    "oi_chg_7d_pct": 11.81,
     "oi_chg_7d_from_to_utc": [
-     "2026-12-04 16:00",
-     "2026-12-11 16:00"
+     "2026-12-05 16:00",
+     "2026-12-12 16:00"
     ],
     "oi_chg_7d_zero_rows": 0
    }
   },
   "XRP": {
    "hl": {
-    "funding_hourly": 2.8974e-06,
-    "funding_ann_pct": 2.54,
-    "oi_coins": 80193606.0,
-    "oi_usd": 63069063.0,
-    "premium_pct": -0.0644,
-    "chg_24h_pct": 3.119,
-    "mark": 0.78646
+    "funding_hourly": -3.143e-07,
+    "funding_ann_pct": -0.28,
+    "oi_coins": 84252080.0,
+    "oi_usd": 65973591.0,
+    "premium_pct": -0.0562,
+    "chg_24h_pct": -0.184,
+    "mark": 0.78305
    },
    "okx": {
-    "funding_8h_pct": 0.00213,
-    "funding_ann_pct": 2.33,
-    "oi_usd": 61259855.0,
-    "oi_all_usd": 73845436.0,
-    "oi_chg_24h_pct": 2.27,
+    "funding_8h_pct": 0.00103,
+    "funding_ann_pct": 1.13,
+    "oi_usd": 58641559.0,
+    "oi_all_usd": 71333195.0,
+    "oi_chg_24h_pct": -2.68,
     "oi_chg_24h_from_to_utc": [
-     "2026-12-11 14:00",
-     "2026-12-12 14:00"
+     "2026-12-12 13:00",
+     "2026-12-13 13:00"
     ],
     "oi_chg_24h_zero_rows": 0,
-    "oi_chg_7d_pct": -12.03,
+    "oi_chg_7d_pct": 7.17,
     "oi_chg_7d_from_to_utc": [
-     "2026-12-04 16:00",
-     "2026-12-11 16:00"
+     "2026-12-05 16:00",
+     "2026-12-12 16:00"
     ],
     "oi_chg_7d_zero_rows": 0
    }
   },
   "BNB": {
    "hl": {
-    "funding_hourly": -2.9326e-06,
-    "funding_ann_pct": -2.57,
-    "oi_coins": 39245.04,
-    "oi_usd": 17769371.0,
-    "premium_pct": -0.0547,
-    "chg_24h_pct": 3.987,
-    "mark": 452.78
+    "funding_hourly": 1.25e-05,
+    "funding_ann_pct": 10.95,
+    "oi_coins": 38760.67,
+    "oi_usd": 17461680.0,
+    "premium_pct": -0.0333,
+    "chg_24h_pct": -0.078,
+    "mark": 450.5
    },
    "okx": {
-    "funding_8h_pct": -0.0038,
-    "funding_ann_pct": -4.16,
-    "oi_usd": 24343606.0,
-    "oi_all_usd": 25853713.0,
-    "oi_chg_24h_pct": -2.05,
+    "funding_8h_pct": 0.00617,
+    "funding_ann_pct": 6.75,
+    "oi_usd": 24986654.0,
+    "oi_all_usd": 26451947.0,
+    "oi_chg_24h_pct": 2.01,
     "oi_chg_24h_from_to_utc": [
-     "2026-12-11 14:00",
-     "2026-12-12 14:00"
+     "2026-12-12 13:00",
+     "2026-12-13 13:00"
     ],
     "oi_chg_24h_zero_rows": 0,
-    "oi_chg_7d_pct": -22.83,
+    "oi_chg_7d_pct": -2.38,
     "oi_chg_7d_from_to_utc": [
-     "2026-12-04 16:00",
-     "2026-12-11 16:00"
+     "2026-12-05 16:00",
+     "2026-12-12 16:00"
     ],
     "oi_chg_7d_zero_rows": 0
    }
   },
   "LTC": {
    "hl": {
-    "funding_hourly": 4.0288e-06,
-    "funding_ann_pct": 3.53,
-    "oi_coins": 253330.72,
-    "oi_usd": 10080283.0,
-    "premium_pct": -0.0382,
-    "chg_24h_pct": 7.814,
-    "mark": 39.791
+    "funding_hourly": -2.2248e-06,
+    "funding_ann_pct": -1.95,
+    "oi_coins": 252542.1,
+    "oi_usd": 10090320.0,
+    "premium_pct": -0.0303,
+    "chg_24h_pct": 2.752,
+    "mark": 39.955
    },
    "okx": {
-    "funding_8h_pct": -0.01056,
-    "funding_ann_pct": -11.57,
-    "oi_usd": 17574020.0,
-    "oi_all_usd": 22004067.0,
-    "oi_chg_24h_pct": 6.91,
+    "funding_8h_pct": -0.00546,
+    "funding_ann_pct": -5.98,
+    "oi_usd": 17550542.0,
+    "oi_all_usd": 22069921.0,
+    "oi_chg_24h_pct": 2.14,
     "oi_chg_24h_from_to_utc": [
-     "2026-12-11 14:00",
-     "2026-12-12 14:00"
+     "2026-12-12 13:00",
+     "2026-12-13 13:00"
     ],
     "oi_chg_24h_zero_rows": 0,
-    "oi_chg_7d_pct": -8.07,
+    "oi_chg_7d_pct": 20.24,
     "oi_chg_7d_from_to_utc": [
-     "2026-12-04 16:00",
-     "2026-12-11 16:00"
+     "2026-12-05 16:00",
+     "2026-12-12 16:00"
     ],
     "oi_chg_7d_zero_rows": 0
    }
@@ -1125,27 +1125,27 @@
    "hl": {
     "funding_hourly": 1.25e-05,
     "funding_ann_pct": 10.95,
-    "oi_coins": 18500766.7,
-    "oi_usd": 1115725737.0,
-    "premium_pct": -0.0597,
-    "chg_24h_pct": 4.678,
-    "mark": 60.307
+    "oi_coins": 18469121.02,
+    "oi_usd": 1129645318.0,
+    "premium_pct": -0.0258,
+    "chg_24h_pct": 1.757,
+    "mark": 61.164
    },
    "okx": {
-    "funding_8h_pct": 0.00074,
-    "funding_ann_pct": 0.81,
-    "oi_usd": 83350556.0,
-    "oi_all_usd": 90156220.0,
-    "oi_chg_24h_pct": 4.22,
+    "funding_8h_pct": 0.01,
+    "funding_ann_pct": 10.95,
+    "oi_usd": 88550259.0,
+    "oi_all_usd": 95104678.0,
+    "oi_chg_24h_pct": 5.38,
     "oi_chg_24h_from_to_utc": [
-     "2026-12-11 14:00",
-     "2026-12-12 14:00"
+     "2026-12-12 13:00",
+     "2026-12-13 13:00"
     ],
     "oi_chg_24h_zero_rows": 0,
-    "oi_chg_7d_pct": -12.51,
+    "oi_chg_7d_pct": 17.24,
     "oi_chg_7d_from_to_utc": [
-     "2026-12-04 16:00",
-     "2026-12-11 16:00"
+     "2026-12-05 16:00",
+     "2026-12-12 16:00"
     ],
     "oi_chg_7d_zero_rows": 0
    }
@@ -1153,15 +1153,15 @@
  },
  "dvol": {
   "BTC": {
-   "dvol": 68.38,
-   "pctile_1y": 97.3,
-   "change_7d": -33.98,
+   "dvol": 67.5,
+   "pctile_1y": 97.0,
+   "change_7d": -21.31,
    "days": 371
   },
   "ETH": {
-   "dvol": 74.83,
-   "pctile_1y": 91.1,
-   "change_7d": -22.94,
+   "dvol": 72.45,
+   "pctile_1y": 86.5,
+   "change_7d": -18.01,
    "days": 371
   }
  },
@@ -1169,25 +1169,25 @@
   "BTC": {
    "next": [
     {
-     "expiry_utc": "2026-12-13 08:00",
-     "oi_coins": 2895.4,
-     "oi_usd": 139221979.0,
-     "put_call": 1.472
-    },
-    {
      "expiry_utc": "2026-12-14 08:00",
-     "oi_coins": 2733.0,
-     "oi_usd": 131400153.0,
-     "put_call": 0.598
+     "oi_coins": 3028.7,
+     "oi_usd": 144550674.0,
+     "put_call": 0.738
     },
     {
      "expiry_utc": "2026-12-15 08:00",
-     "oi_coins": 700.7,
-     "oi_usd": 33688773.0,
-     "put_call": 0.493
+     "oi_coins": 1217.4,
+     "oi_usd": 58097737.0,
+     "put_call": 0.87
     },
     {
      "expiry_utc": "2026-12-16 08:00",
+     "oi_coins": 516.4,
+     "oi_usd": 24643538.0,
+     "put_call": 3.985
+    },
+    {
+     "expiry_utc": "2026-12-17 08:00",
      "oi_coins": 0.0,
      "oi_usd": 0.0,
      "put_call": null
@@ -1195,34 +1195,34 @@
    ],
    "largest_next_30d": {
     "expiry_utc": "2026-12-25 08:00",
-    "oi_coins": 205094.0,
-    "oi_usd": 9863448329.0,
-    "put_call": 0.764
+    "oi_coins": 205838.6,
+    "oi_usd": 9827037347.0,
+    "put_call": 0.762
    },
-   "total_oi_coins": 466804.6
+   "total_oi_coins": 468252.5
   },
   "ETH": {
    "next": [
     {
-     "expiry_utc": "2026-12-13 08:00",
-     "oi_coins": 25334.0,
-     "oi_usd": 37296461.0,
-     "put_call": 1.112
-    },
-    {
      "expiry_utc": "2026-12-14 08:00",
-     "oi_coins": 24947.0,
-     "oi_usd": 36709760.0,
-     "put_call": 0.687
+     "oi_coins": 30719.0,
+     "oi_usd": 45248473.0,
+     "put_call": 0.554
     },
     {
      "expiry_utc": "2026-12-15 08:00",
-     "oi_coins": 4650.0,
-     "oi_usd": 6842708.0,
-     "put_call": 0.716
+     "oi_coins": 7026.0,
+     "oi_usd": 10348244.0,
+     "put_call": 0.797
     },
     {
      "expiry_utc": "2026-12-16 08:00",
+     "oi_coins": 1281.0,
+     "oi_usd": 1886734.0,
+     "put_call": 2.598
+    },
+    {
+     "expiry_utc": "2026-12-17 08:00",
      "oi_coins": 0.0,
      "oi_usd": 0.0,
      "put_call": null
@@ -1230,102 +1230,102 @@
    ],
    "largest_next_30d": {
     "expiry_utc": "2026-12-25 08:00",
-    "oi_coins": 796926.0,
-    "oi_usd": 1173162734.0,
-    "put_call": 0.436
+    "oi_coins": 802381.0,
+    "oi_usd": 1182123856.0,
+    "put_call": 0.444
    },
-   "total_oi_coins": 1756828.0
+   "total_oi_coins": 1750777.0
   }
  },
  "movers": {
   "source": "Binance spot, rolling 24h at snapshot time",
-  "universe_n": 25,
+  "universe_n": 20,
   "min_qvol_musd": 10.0,
-  "btc_chg_24h_pct": 4.694,
-  "up_n": 18,
-  "beat_btc_n": 8,
+  "btc_chg_24h_pct": -0.066,
+  "up_n": 13,
+  "beat_btc_n": 14,
   "top": [
    {
-    "sym": "GIGGLE",
-    "chg_24h_pct": 23.676,
-    "qvol_musd": 13.4
+    "sym": "EDEN",
+    "chg_24h_pct": 11.164,
+    "qvol_musd": 28.9
+   },
+   {
+    "sym": "MON",
+    "chg_24h_pct": 8.896,
+    "qvol_musd": 13.9
+   },
+   {
+    "sym": "QNT",
+    "chg_24h_pct": 4.924,
+    "qvol_musd": 11.2
    },
    {
     "sym": "PREDICT",
-    "chg_24h_pct": 23.318,
-    "qvol_musd": 31.4
+    "chg_24h_pct": 3.662,
+    "qvol_musd": 10.5
    },
    {
-    "sym": "SOXLB",
-    "chg_24h_pct": 11.297,
-    "qvol_musd": 44.6
+    "sym": "UNI",
+    "chg_24h_pct": 3.484,
+    "qvol_musd": 19.3
    },
    {
     "sym": "LTC",
-    "chg_24h_pct": 7.88,
-    "qvol_musd": 29.5
+    "chg_24h_pct": 2.75,
+    "qvol_musd": 16.9
    },
    {
-    "sym": "SPCXB",
-    "chg_24h_pct": 5.941,
-    "qvol_musd": 18.1
+    "sym": "HYPE",
+    "chg_24h_pct": 1.762,
+    "qvol_musd": 46.0
    },
    {
-    "sym": "ENA",
-    "chg_24h_pct": 5.491,
-    "qvol_musd": 21.6
-   },
-   {
-    "sym": "ZEC",
-    "chg_24h_pct": 5.248,
-    "qvol_musd": 122.9
-   },
-   {
-    "sym": "PEPE",
-    "chg_24h_pct": 4.913,
-    "qvol_musd": 18.3
+    "sym": "TRX",
+    "chg_24h_pct": 1.25,
+    "qvol_musd": 19.6
    }
   ],
   "bottom": [
    {
-    "sym": "KITE",
-    "chg_24h_pct": -18.816,
-    "qvol_musd": 18.0
-   },
-   {
-    "sym": "STRK",
-    "chg_24h_pct": -9.368,
-    "qvol_musd": 12.1
-   },
-   {
-    "sym": "BARD",
-    "chg_24h_pct": -4.657,
-    "qvol_musd": 11.0
-   },
-   {
-    "sym": "EDEN",
-    "chg_24h_pct": -2.86,
-    "qvol_musd": 32.0
-   },
-   {
     "sym": "AT",
-    "chg_24h_pct": -2.276,
-    "qvol_musd": 30.1
+    "chg_24h_pct": -58.177,
+    "qvol_musd": 22.4
+   },
+   {
+    "sym": "ZEC",
+    "chg_24h_pct": -3.115,
+    "qvol_musd": 55.9
    },
    {
     "sym": "NEAR",
-    "chg_24h_pct": -1.016,
-    "qvol_musd": 28.1
+    "chg_24h_pct": -1.061,
+    "qvol_musd": 26.8
+   },
+   {
+    "sym": "SOL",
+    "chg_24h_pct": -0.966,
+    "qvol_musd": 122.9
+   },
+   {
+    "sym": "XRP",
+    "chg_24h_pct": -0.077,
+    "qvol_musd": 40.8
+   },
+   {
+    "sym": "BTC",
+    "chg_24h_pct": -0.066,
+    "qvol_musd": 750.2
+   },
+   {
+    "sym": "BNB",
+    "chg_24h_pct": -0.058,
+    "qvol_musd": 30.2
    },
    {
     "sym": "U",
-    "chg_24h_pct": -0.02,
-    "qvol_musd": 30.6
-   },
-   {
-    "sym": "TRX",
-    "chg_24h_pct": 1.49,
-    "qvol_musd": 32.0
+    "chg_24h_pct": 0.01,
+    "qvol_musd": 16.3
    }
   ]
  },
