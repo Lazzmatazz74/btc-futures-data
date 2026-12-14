@@ -1,98 +1,98 @@
 {
  "BTCUSDT premium 1h": {
   "file": "data/extra/BTCUSDT-premium-1h.csv",
-  "rows": 60671,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 60695,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "BTCUSDT spot 1h": {
   "file": "data/extra/BTCUSDT-spot-1h.csv",
-  "rows": 60881,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 60905,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "ETHUSDT premium 1h": {
   "file": "data/extra/ETHUSDT-premium-1h.csv",
-  "rows": 60671,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 60695,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "ETHUSDT spot 1h": {
   "file": "data/extra/ETHUSDT-spot-1h.csv",
-  "rows": 60881,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 60905,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "XRPUSDT premium 1h": {
   "file": "data/extra/XRPUSDT-premium-1h.csv",
-  "rows": 60567,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 60591,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "XRPUSDT spot 1h": {
   "file": "data/extra/XRPUSDT-spot-1h.csv",
-  "rows": 60881,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 60905,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "BNBUSDT premium 1h": {
   "file": "data/extra/BNBUSDT-premium-1h.csv",
-  "rows": 59703,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 59727,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "BNBUSDT spot 1h": {
   "file": "data/extra/BNBUSDT-spot-1h.csv",
-  "rows": 60881,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 60905,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "HYPEUSDT premium 1h": {
   "file": "data/extra/HYPEUSDT-premium-1h.csv",
-  "rows": 13406,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 13430,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "HYPEUSDT spot 1h": {
   "file": "data/extra/HYPEUSDT-spot-1h.csv",
-  "rows": 1909,
-  "last_utc": "2026-12-12 23:00",
+  "rows": 1933,
+  "last_utc": "2026-12-13 23:00",
   "error": null
  },
  "coinbase BTC-USD 1h": {
   "file": "data/extra/coinbase-BTC-USD-1h.csv",
-  "rows": 60920,
-  "last_utc": "2026-12-13 23:00",
+  "rows": 60937,
+  "last_utc": "2026-12-14 16:00",
   "error": null
  },
  "coinbase ETH-USD 1h": {
   "file": "data/extra/coinbase-ETH-USD-1h.csv",
-  "rows": 60920,
-  "last_utc": "2026-12-13 23:00",
+  "rows": 60937,
+  "last_utc": "2026-12-14 16:00",
   "error": null
  },
  "deribit DVOL BTC 1h": {
   "file": "data/extra/deribit-dvol-BTC-1h.csv",
-  "rows": 50183,
-  "last_utc": "2026-12-13 23:00",
+  "rows": 50200,
+  "last_utc": "2026-12-14 16:00",
   "error": null
  },
  "deribit options BTC": {
   "file": "data/extra/deribit-options-BTC.csv",
-  "rows": 165,
-  "last_utc": "2026-12-14 00:01",
+  "rows": 166,
+  "last_utc": "2026-12-14 17:53",
   "error": null
  },
  "deribit DVOL ETH 1h": {
   "file": "data/extra/deribit-dvol-ETH-1h.csv",
-  "rows": 50183,
-  "last_utc": "2026-12-13 23:00",
+  "rows": 50200,
+  "last_utc": "2026-12-14 16:00",
   "error": null
  },
  "deribit options ETH": {
   "file": "data/extra/deribit-options-ETH.csv",
-  "rows": 165,
-  "last_utc": "2026-12-14 00:01",
+  "rows": 166,
+  "last_utc": "2026-12-14 17:53",
   "error": null
  },
  "cftc CME bitcoin TFF": {
@@ -101,5 +101,5 @@
   "last_utc": "2026-12-08 00:00",
   "error": null
  },
- "_run_utc": "2026-12-14 00:01"
+ "_run_utc": "2026-12-14 17:53"
 }
