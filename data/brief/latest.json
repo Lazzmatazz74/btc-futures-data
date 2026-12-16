@@ -1,8 +1,8 @@
 {
- "run_utc": "2026-12-16 13:44:11",
+ "run_utc": "2026-12-16 19:07:12",
  "data_end": "2026-12-16 00:00:00",
  "data_end_latest_coin": "2026-12-16 00:00:00",
- "previous_run_data_end": "2026-12-15 00:00:00",
+ "previous_run_data_end": "2026-12-16 00:00:00",
  "unknown_gaps": [
   {
    "sym": "BTCUSDT",
@@ -90,14 +90,14 @@
    "LTCUSDT-1h: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 23:00 (24 bars)']",
    "LTCUSDT-1d: NEW GAP ['2026-10-28 00:00 .. 2026-10-28 00:00 (1 bars)']"
   ],
-  "download_run_utc": "2026-12-16 12:57",
+  "download_run_utc": "2026-12-16 18:36",
   "lag_hours": {
-   "BTCUSDT-15m": 13.0,
-   "ETHUSDT-15m": 13.0,
-   "XRPUSDT-15m": 13.0,
-   "BNBUSDT-15m": 13.0,
-   "HYPEUSDT-15m": 13.0,
-   "LTCUSDT-15m": 13.0
+   "BTCUSDT-15m": 18.6,
+   "ETHUSDT-15m": 18.6,
+   "XRPUSDT-15m": 18.6,
+   "BNBUSDT-15m": 18.6,
+   "HYPEUSDT-15m": 18.6,
+   "LTCUSDT-15m": 18.6
   },
   "metrics_density_7d": {
    "BTC": 0.064,
@@ -261,7 +261,7 @@
   }
  },
  "new_rows": {
-  "flag_log": 2,
+  "flag_log": 0,
   "comp_log": 0
  }
 }
