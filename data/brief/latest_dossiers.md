@@ -1,8 +1,8 @@
-# X3 signal dossiers — data to 2026-12-20 00:00 UTC
+# X3 signal dossiers — data to 2026-12-21 00:00 UTC
 
 Information only — no call. The flags have NOT passed their test (Workstream B: primary p = 0.92); they must never block a trade. Live verdict after 60 live signals.
 
-## ETH LONG — PW ACC — entry 2026-12-19 04:00 UTC (OPEN)
+## ETH LONG — PW ACC — entry 2026-12-19 04:00 UTC (closed 2026-12-20 14:15, -1.02R)
 
 | Entry | Stop | Target (3R) | Stop % | G3 | 200-DMA |
 |---|---|---|---|---|---|
