@@ -2,7 +2,7 @@
 
 Information only — no call. The flags have NOT passed their test (Workstream B: primary p = 0.92); they must never block a trade. Live verdict after 60 live signals.
 
-## ETH LONG — PW FSB — entry 2026-12-25 10:30 UTC (OPEN)
+## ETH LONG — PW FSB — entry 2026-12-25 10:30 UTC (closed 2026-12-28 07:45, -1.01R)
 
 | Entry | Stop | Target (3R) | Stop % | G3 | 200-DMA |
 |---|---|---|---|---|---|
