@@ -1,0 +1,48 @@
+name: Alert check rev1 (warning light + old lows)
+
+# Started by Matej's scheduled task "Trading alert" (GitHub's own schedule starts hours late, measured 30.12.2026).
+# Writes only data/alert/. Information only: nothing here trades.
+
+on:
+  workflow_dispatch: {}
+
+concurrency:
+  group: alert-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            alert/
+            data/alert/
+            data/*USDT-1d.csv
+            data/BTCUSDT-metrics.csv
+            data/extra/*USDT-spot-1h.csv
+            data/extra/coinbase-BTC-USD-1h.csv
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install pandas
+        run: pip install pandas
+
+      - name: Check
+        run: python -W ignore alert/alert_check_rev1.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/alert/
+          git commit -m "Alert check rev1: $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 10; done; exit 1
