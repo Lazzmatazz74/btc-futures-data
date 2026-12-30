@@ -61,38 +61,38 @@
  },
  "coinbase BTC-USD 1h": {
   "file": "data/extra/coinbase-BTC-USD-1h.csv",
-  "rows": 61313,
-  "last_utc": "2026-12-30 08:00",
+  "rows": 61320,
+  "last_utc": "2026-12-30 15:00",
   "error": null
  },
  "coinbase ETH-USD 1h": {
   "file": "data/extra/coinbase-ETH-USD-1h.csv",
-  "rows": 61313,
-  "last_utc": "2026-12-30 08:00",
+  "rows": 61320,
+  "last_utc": "2026-12-30 15:00",
   "error": null
  },
  "deribit DVOL BTC 1h": {
   "file": "data/extra/deribit-dvol-BTC-1h.csv",
-  "rows": 50576,
-  "last_utc": "2026-12-30 08:00",
+  "rows": 50583,
+  "last_utc": "2026-12-30 15:00",
   "error": null
  },
  "deribit options BTC": {
   "file": "data/extra/deribit-options-BTC.csv",
-  "rows": 198,
-  "last_utc": "2026-12-30 09:44",
+  "rows": 199,
+  "last_utc": "2026-12-30 16:28",
   "error": null
  },
  "deribit DVOL ETH 1h": {
   "file": "data/extra/deribit-dvol-ETH-1h.csv",
-  "rows": 50576,
-  "last_utc": "2026-12-30 08:00",
+  "rows": 50583,
+  "last_utc": "2026-12-30 15:00",
   "error": null
  },
  "deribit options ETH": {
   "file": "data/extra/deribit-options-ETH.csv",
-  "rows": 198,
-  "last_utc": "2026-12-30 09:45",
+  "rows": 199,
+  "last_utc": "2026-12-30 16:28",
   "error": null
  },
  "cftc CME bitcoin TFF": {
@@ -101,5 +101,5 @@
   "last_utc": "2026-12-21 00:00",
   "error": null
  },
- "_run_utc": "2026-12-30 09:45"
+ "_run_utc": "2026-12-30 16:28"
 }
