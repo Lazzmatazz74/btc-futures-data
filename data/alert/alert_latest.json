@@ -1,7 +1,7 @@
 {
- "run_utc": "2026-12-30 20:49:20",
+ "run_utc": "2026-12-30 21:08:08",
  "script": "alert_check_rev1.py",
- "message": "The alert is running. Warning light: OFF. Nearest old lows below price: BTC 38,545, ETH 1,192, XRP 0.5706, BNB 397.29, HYPE 53.71, LTC 29.23. From now on you only hear from it when something changes.",
+ "message": "",
  "warnings": [],
  "events": [],
  "state": {
@@ -896,32 +896,32 @@
   "BTC": {
    "archive_end": "2026-12-29",
    "live": "OKX",
-   "price": 48307.0
+   "price": 48239.4
   },
   "ETH": {
    "archive_end": "2026-12-29",
    "live": "OKX",
-   "price": 1559.63
+   "price": 1557.18
   },
   "XRP": {
    "archive_end": "2026-12-29",
    "live": "OKX",
-   "price": 0.7421
+   "price": 0.7402
   },
   "BNB": {
    "archive_end": "2026-12-29",
    "live": "OKX",
-   "price": 455.48
+   "price": 454.68
   },
   "HYPE": {
    "archive_end": "2026-12-29",
    "live": "OKX",
-   "price": 64.794
+   "price": 64.509
   },
   "LTC": {
    "archive_end": "2026-12-29",
    "live": "OKX",
-   "price": 39.3
+   "price": 39.18
   }
  },
  "errors": []
