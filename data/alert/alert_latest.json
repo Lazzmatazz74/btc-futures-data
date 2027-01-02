@@ -1,6 +1,6 @@
 {
- "run_utc": "2027-01-02 11:06:58",
- "script": "alert_check_rev1.py",
+ "run_utc": "2027-01-02 16:33:24",
+ "script": "alert_check_rev2.py",
  "message": "",
  "warnings": [],
  "events": [],
@@ -890,38 +890,45 @@
    "BNB": [],
    "HYPE": [],
    "LTC": []
+  },
+  "bull": {
+   "on": false,
+   "day": "2027-01-01",
+   "close": 47354.0,
+   "avg": 53072.302,
+   "rising": false
   }
  },
  "sources": {
   "BTC": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 47170.9
+   "price": 46795.7
   },
   "ETH": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 1527.75
+   "price": 1490.91
   },
   "XRP": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 0.7197
+   "price": 0.7107
   },
   "BNB": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 450.0
+   "price": 445.56
   },
   "HYPE": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 67.935
+   "price": 69.0
   },
   "LTC": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 38.41
+   "price": 38.86
   }
  },
  "errors": []
