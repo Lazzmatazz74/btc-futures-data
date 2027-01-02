@@ -1,14 +1,14 @@
 {
- "run_utc": "2027-01-02 07:07:16",
+ "run_utc": "2027-01-02 11:06:58",
  "script": "alert_check_rev1.py",
  "message": "",
  "warnings": [],
  "events": [],
  "state": {
   "light_on": false,
-  "light_day": "2027-01-01",
-  "crowd_rank": 0.63,
-  "cb_rank": 0.43,
+  "light_day": "2027-01-02",
+  "crowd_rank": 0.71,
+  "cb_rank": 0.32,
   "old_lows": {
    "BTC": {
     "3621.81": {
@@ -894,34 +894,34 @@
  },
  "sources": {
   "BTC": {
-   "archive_end": "2026-12-31",
+   "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 46891.2
+   "price": 47170.9
   },
   "ETH": {
-   "archive_end": "2026-12-31",
+   "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 1524.93
+   "price": 1527.75
   },
   "XRP": {
-   "archive_end": "2026-12-31",
+   "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 0.7177
+   "price": 0.7197
   },
   "BNB": {
-   "archive_end": "2026-12-31",
+   "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 446.17
+   "price": 450.0
   },
   "HYPE": {
-   "archive_end": "2026-12-31",
+   "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 68.45
+   "price": 67.935
   },
   "LTC": {
-   "archive_end": "2026-12-31",
+   "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 38.39
+   "price": 38.41
   }
  },
  "errors": []
