@@ -1,5 +1,5 @@
 {
- "run_utc": "2027-01-02 16:33:24",
+ "run_utc": "2027-01-02 18:07:12",
  "script": "alert_check_rev2.py",
  "message": "",
  "warnings": [],
@@ -903,32 +903,32 @@
   "BTC": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 46795.7
+   "price": 47369.3
   },
   "ETH": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 1490.91
+   "price": 1512.98
   },
   "XRP": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 0.7107
+   "price": 0.7202
   },
   "BNB": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 445.56
+   "price": 449.23
   },
   "HYPE": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 69.0
+   "price": 69.883
   },
   "LTC": {
    "archive_end": "2027-01-01",
    "live": "OKX",
-   "price": 38.86
+   "price": 39.61
   }
  },
  "errors": []
